@@ -141,7 +141,7 @@
     "yargs-parser": "^13.1.2",
     "**/find-babel-config/json5": "^2.2.3",
     "**/loader-utils/json5": "^2.2.3",
-    "**/react-dev-utils/cross-spawn": "^7.0.5",
+    "**/react-dev-utils/cross-spawn": "^7.1.1",
     "**/react-router/path-to-regexp": "^1.9.0",
     "**/svgo/css-select/domutils": "2.7.0",
     "**/webpack-dev-server/http-proxy-middleware": "^2.0.12"
